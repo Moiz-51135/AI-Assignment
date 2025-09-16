@@ -1,0 +1,17 @@
+# VM Traffic Detection System Requirements
+# Task 1: Rules-based VM Traffic Detection
+
+# Core dependencies
+pandas>=1.5.0
+numpy>=1.21.0
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Data processing
+python-dateutil>=2.8.0
+
+# Optional: For enhanced text processing
+# nltk>=3.7  # Uncomment if needed for advanced text analysis
+# scikit-learn>=1.1.0  # Uncomment if ML features are added later
